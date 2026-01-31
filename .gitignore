@@ -1,2 +1,10 @@
 /node_modules
 .env
+
+mongodb+srv://manojnaik:<db_password>
+@review-management-syste.lzudzf6.mongodb.net/?
+appName=review-management-system-cluster
+
+mongodb+srv://manojnaik:<db_password>12345@
+review-management-syste.lzudzf6.mongodb.net/crms-db?
+retryWrites=true&w=majority
